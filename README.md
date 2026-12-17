@@ -16,7 +16,7 @@ When you paste text, Humanizer shows its work before giving you the final versio
 
 ## Long papers and AI detectors
 
-Detectors such as GPTZero mostly do not look for stock words. They score how predictable each word is and how evenly the text is paced. Word-level fixes barely move those scores on a long paper. `long-paper.md` explains this and gives six checks, a fact-sheet drafting method, and two scripts:
+Detectors such as GPTZero mostly do not look for stock words. They score how predictable each word is and how evenly the text is paced. Word-level fixes barely move those scores on a long paper. `long-paper.md` explains this and gives six checks that apply at any length, a fact-sheet drafting method, and two scripts:
 
 1. **Calibrate.** Build a sentence-length profile from 2 to 5 papers the writer wrote alone:
 

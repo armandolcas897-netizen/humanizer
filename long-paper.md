@@ -1,6 +1,8 @@
-# Long-paper pass
+# Detector pass
 
-Use this pass on any text over about 1,500 words, after the 35 patterns in `SKILL.md`. The patterns remove word-level tells. This pass fixes the structure and the content, which is where long texts usually get flagged.
+Use this pass on any text that may be run through an AI detector, at any length, after the 35 patterns in `SKILL.md`. The patterns remove word-level tells. This pass fixes the structure and the content, which is where flagged text usually fails.
+
+L3 (report, don't explain), L4 (no invented reactions), and the fact sheet matter at every length, even 100 words. L1, L2, and L5 matter more as text grows past a few hundred words. The audit script needs at least 5 sentences.
 
 ## What detectors measure
 

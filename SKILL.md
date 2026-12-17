@@ -391,9 +391,9 @@ Remove only the unsupported defense. If it contains a real claim, state that cla
 
 One rejected option may be valid. Several short, unrelated rejections are a stronger sign. Ask what new information each sentence adds. If it only records an earlier edit, rewrite the paragraph around its main point.
 
-## Long papers
+## Text that AI detectors will score
 
-For text over about 1,500 words, read `long-paper.md` in this skill's folder and follow it after the 35 patterns. It explains what AI detectors measure (predictability and even pacing, not stock words) and adds six checks (L1 to L6). It also covers drafting from a fact sheet, asking the writer for their own words, and two scripts: `scripts/calibrate_profile.py` builds a sentence-length profile from the writer's own papers, and `scripts/variation_audit.py` checks a draft against it.
+For any text that may be run through an AI detector, at any length, read `long-paper.md` in this skill's folder and follow it after the 35 patterns. It explains what AI detectors measure (predictability and even pacing, not stock words) and adds six checks (L1 to L6). It also covers drafting from a fact sheet, asking the writer for their own words, and two scripts: `scripts/calibrate_profile.py` builds a sentence-length profile from the writer's own papers, and `scripts/variation_audit.py` checks a draft against it.
 
 ## Check for false positives
 
@@ -451,7 +451,7 @@ These details often carry the writer's voice. Keep them unless they hurt the mea
    - **"Did the rewrite add or remove any fact, name, number, date, quote, citation, ranking, or other claim?"**
    Treat any unsupported addition or lost claim as an error.
 4. Write the final version. State each point naturally instead of patching one flagged phrase at a time. If a sentence stays awkward, rewrite the paragraph around its main point. Apply the dash rule in §14.
-5. For text over about 1,500 words, follow `long-paper.md`, run `scripts/variation_audit.py`, and fix what it flags before returning the result.
+5. For text that an AI detector may score, at any length, follow `long-paper.md`, run `scripts/variation_audit.py`, and fix what it flags before returning the result.
 
 Return the result required by [How to return the result](#how-to-return-the-result).
 
