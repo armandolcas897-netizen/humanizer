@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanizer Long-form"
+  short_description: "Make AI-written text sound like the writer"
+  default_prompt: "Use $humanizer-longform to rewrite this text in my voice without changing its facts."

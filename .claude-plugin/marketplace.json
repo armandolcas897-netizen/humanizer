@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "humanizer-longform",
+  "owner": {
+    "name": "armandolcas897-netizen",
+    "url": "https://github.com/armandolcas897-netizen"
+  },
+  "description": "Install Humanizer Long-form as a Claude plugin.",
+  "plugins": [
+    {
+      "name": "humanizer-longform",
+      "source": "./",
+      "description": "Rewrite AI-sounding text so it reads naturally, with a long-paper pass for text that AI detectors flag.",
+      "license": "MIT",
+      "keywords": [
+        "writing",
+        "editing",
+        "ai-detection",
+        "humanize",
+        "prose",
+        "style"
+      ]
+    }
+  ]
+}

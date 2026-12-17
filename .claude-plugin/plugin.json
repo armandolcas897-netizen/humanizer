@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "humanizer-longform",
+  "description": "Rewrite AI-sounding text so it reads naturally, with a long-paper pass for text that AI detectors flag.",
+  "version": "2.12.0",
+  "author": {
+    "name": "armandolcas897-netizen",
+    "url": "https://github.com/armandolcas897-netizen"
+  },
+  "homepage": "https://github.com/armandolcas897-netizen/humanizer",
+  "repository": "https://github.com/armandolcas897-netizen/humanizer",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "editing",
+    "ai-detection",
+    "humanize",
+    "prose",
+    "style"
+  ],
+  "skills": [
+    "./"
+  ]
+}
